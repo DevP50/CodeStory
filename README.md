@@ -11,7 +11,7 @@ CodeStory scans all your local projects inside VS Code—even folders without Gi
 • Flow State Archetype & #1 MVP Project: Discovers your peak coding window, crowns your most-worked-on project, and highlights your top programming language.
 • 1-Click Shareable Receipt: Copy a formatted developer summary card straight to your clipboard to share on LinkedIn or X.
 
-## Screenshots
+## Screenshots 
 ![alt text](<Screenshot 2026-12-11 133129-1.png>)
 
 # 🚀 How to Use
