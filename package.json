@@ -1,6 +1,6 @@
 {
-  "name": "codestory-wrapped",
-  "displayName": "CodeStory",
+  "name": "devstory-wrapped",
+  "displayName": "DevStory",
   "publisher": "GilbertJuniorDev",
   "description": "Turn your local Git commits into a Spotify Wrapped-style weekly, monthly, and 2026 yearly coding story right inside VS Code.",
   "version": "0.0.1",
