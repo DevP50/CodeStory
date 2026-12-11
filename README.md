@@ -1,71 +1,33 @@
-# codewrapped README
+# 📖 CodeStory — Your Developer Storyline Inside VS Code
 
-This is the README for your extension "codewrapped". After writing up a brief description, we recommend including the following sections.
+CodeStory scans all your local projects inside VS Code—even folders without Git—and generates a cinematic, 5-slide story of your coding Week, Month, and 2026 Year.
 
-## Features
+## ✨ Features
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+• Works on Non-Git Folders: Unlike Git-only tools, CodeStory reads file modification timestamps (mtime) alongside Git commit history so student assignments, local experiments, and uninitialized folders all count.
+• Retroactive From Day One: Install CodeStory today and immediately generate your full 2026 Yearly Story from existing files on your computer—no waiting weeks for data to build up.
+• Three Story Timeframes: Switch seamlessly between ⚡ Weekly (7 Days), 📅 Monthly (30 Days), and 🎆 2026 Yearly recaps.
+• Unified Activity Heatmap & Streaks: Visualize your active days, longest consecutive coding streak, and consistency percentage in one clean grid.
+• Flow State Archetype & #1 MVP Project: Discovers your peak coding window, crowns your most-worked-on project, and highlights your top programming language.
+• 1-Click Shareable Receipt: Copy a formatted developer summary card straight to your clipboard to share on LinkedIn or X.
 
-For example if there is an image subfolder under your extension project workspace:
+## Screenshots
+![alt text](<Screenshot 2026-12-11 133129-1.png>)
 
-\!\[feature X\]\(images/feature-x.png\)
+# 🚀 How to Use
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+1. Open the Command Palette (Ctrl+Shift+P on Windows/Linux, Cmd+Shift+P on macOS).
+2. Run CodeStory: Open My Coding Story.
+3. Select your main parent projects folder (e.g., Desktop or Projects) once—CodeStory saves your choice automatically.
+4. Click through your 5 story slides, switch timeframes at the top, and copy your receipt!
 
-## Requirements
+🔒 Privacy & Offline First
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+100% Local & Offline. CodeStory scans your selected local workspace directly on your machine and never uploads your code, file names, or project data to any external server.
 
-## Extension Settings
+📋 Release Notes
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
 
-For example:
+0.0.1
 
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
-
-## Known Issues
-
-Calling out known issues can help limit users opening duplicate issues against your extension.
-
-## Release Notes
-
-Users appreciate release notes as you update your extension.
-
-### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
-
----
-
-## Following extension guidelines
-
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
-
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
-
-## Working with Markdown
-
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+• Initial release of CodeStory with multi-project scanning (Git + non-Git), unified activity heatmap, coding archetype detection, and 1-click receipt sharing.

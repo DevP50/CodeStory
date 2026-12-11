@@ -304,6 +304,7 @@ function getStoryHtml(label: string, days: number, data: WrapData, s: StorySumma
 export function activate(context: vscode.ExtensionContext) {
 	console.log('Congratulations, your extension "codestory" is now active!');
 	const disposable = vscode.commands.registerCommand('codestory.helloWorld', async () => {
+		context.subscriptions.push(disposable);
 		 let rootDir = context.globalState.get<string>('codestory.rootDir');
 		if (!rootDir) {
 			const picked = await vscode.window.showOpenDialog({
@@ -386,7 +387,7 @@ export function activate(context: vscode.ExtensionContext) {
 		});
 	});
 
-	context.subscriptions.push(disposable);
+	
 }
 
 // This method is called when your extension is deactivated
