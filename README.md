@@ -12,7 +12,8 @@ CodeStory scans all your local projects inside VS Code—even folders without Gi
 • 1-Click Shareable Receipt: Copy a formatted developer summary card straight to your clipboard to share on LinkedIn or X.
 
 ## Screenshots 
-![alt text](<Screenshot 2026-12-11 133129-1.png>)
+![CodeStory Demo](images/demo.png)
+
 
 # 🚀 How to Use
 
